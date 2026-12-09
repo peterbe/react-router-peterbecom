@@ -19,6 +19,7 @@ const RATE_LIMIT_BOT_AGENTS = new Set([
   "https://babbar.tech/crawler",
   "http://mj12bot.com/",
   "Pinterestbot",
+  "http://www.sogou.com/docs/help/webmasters.htm#07",
 ])
 
 export const limiter = rateLimit({
